@@ -1,0 +1,41 @@
+name: Export Web
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  export-web:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install Godot 4.7.2 + export templates
+        run: |
+          curl -fsSL -o godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q godot.zip
+          chmod +x Godot_v4.7.2-stable_linux.x86_64
+          curl -fsSL -o templates.tpz https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_export_templates.tpz
+          mkdir -p ~/.local/share/godot/export_templates/4.7.2.stable
+          unzip -q templates.tpz -d /tmp/godot-templates
+          cp /tmp/godot-templates/templates/* ~/.local/share/godot/export_templates/4.7.2.stable/ 2>/dev/null || cp -r /tmp/godot-templates/* ~/.local/share/godot/export_templates/4.7.2.stable/
+
+      - name: Headless import (must exit 0)
+        run: ./Godot_v4.7.2-stable_linux.x86_64 --headless --path . --import
+
+      - name: Web export (threads OFF preset)
+        run: |
+          mkdir -p web
+          ./Godot_v4.7.2-stable_linux.x86_64 --headless --path . --export-release "Web" web/index.html
+          ls -la web/
+          test -f web/index.html && test -f web/index.js && test -f web/index.wasm && test -f web/index.pck
+
+      - name: Upload web build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: echo-rival-web
+          path: web/
