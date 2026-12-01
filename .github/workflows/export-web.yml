@@ -7,6 +7,15 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
 jobs:
   export-web:
     runs-on: ubuntu-latest
@@ -34,8 +43,19 @@ jobs:
           ls -la web/
           test -f web/index.html && test -f web/index.js && test -f web/index.wasm && test -f web/index.pck
 
-      - name: Upload web build artifact
-        uses: actions/upload-artifact@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: echo-rival-web
           path: web/
+
+  deploy:
+    if: github.event_name == 'push'
+    needs: export-web
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
