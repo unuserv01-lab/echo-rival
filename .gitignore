@@ -1,0 +1,17 @@
+# Godot generated / local
+.godot/
+*.godot.uid
+*.import
+# Toolchain (large binaries, already verified locally; CI downloads its own)
+tools/
+# Web export output (built by CI / locally, not committed)
+web/
+../echo-rival-web/
+echo-rival-web/
+# Local test scratch
+echo_test_tmp.gd
+# OS / editor
+.DS_Store
+*.tmp
+# IntelliJ IDEA sidecar files
+*.translation

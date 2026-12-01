@@ -1,0 +1,47 @@
+; Engine configuration file.
+; ECHO//RIVAL — Godot 4.7.2, 2D arena duel. Swarm C owns this file.
+;
+; AUTOLOADS: PatternRecorder (Swarm B) + GameManager (Swarm A) — both
+; requested in autoloads-needed.txt, both scripts exist in the repo.
+; Main scene is the TITLE screen (not Main): ECHO//RIVAL's flow is
+; TITLE → Main → intermission/game-over/victory (standalone menu scenes,
+; swapped with change_scene_to_file). Swarm A's autoloads-needed.txt
+; requests main.tscn as the entry, but that assumes the title menu lives
+; as a child node of Main (main.gd auto-starts a run unless a node in group
+; "title_menu" exists) — with Main as the entry the title would never show
+; on first launch. Entry stays title.tscn until the coordinator picks one
+; architecture: (a) scene-swap (current C implementation — GameManager
+; needs change_scene_to_file calls on phase transitions, see report), or
+; (b) title-as-child-of-Main (A instances title.tscn + hud.tscn in Main).
+; Input actions: none in [input] — InputManager builds them at runtime
+; (Swarm A), and UiInputActions (scripts/ui/input_actions.gd) only adds
+; actions that are missing, so the two never conflict.
+
+config_version=5
+
+[autoload]
+
+PatternRecorder="*res://scripts/ai/pattern_recorder.gd"
+GameManager="*res://scripts/core/game_manager.gd"
+
+[application]
+
+config/name="ECHO//RIVAL"
+config/description="A 2D arena duel against ECHO, an AI that records your patterns and adapts to exploit them."
+run/main_scene="res://scenes/menus/title.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.039, 0.055, 0.102, 1)

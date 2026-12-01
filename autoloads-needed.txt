@@ -1,0 +1,17 @@
+# Autoloads requested by the build swarms (Swarm C adds these to project.godot).
+# One line per autoload, in project.godot [autoload] format.
+# Swarm B:
+PatternRecorder="*res://scripts/ai/pattern_recorder.gd"
+# Swarm A:
+GameManager="*res://scripts/core/game_manager.gd"
+
+# --- PROJECT SETTINGS NEEDED (for Swarm C's project.godot; Swarm A may not edit it) ---
+# [application]
+#   run/main_scene = "res://scenes/main.tscn"
+# [display]
+#   window/size/viewport_width = 1280
+#   window/size/viewport_height = 720
+#   window/stretch/mode = "canvas_items"
+#   window/stretch/aspect = "keep"
+#   window/handheld/orientation = 1 (landscape, for the web/phone demo)
+# No [input] actions are required: InputManager builds its actions at runtime.
