@@ -1,0 +1,1495 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/echo_notes.gd</file>
+  <line>44</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/echo_notes.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stylebox'</description>
+  <highlighted_element>stylebox</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Lebrel'</description>
+  <highlighted_element>Lebrel</highlighted_element>
+  <language>TEXT</language>
+  <offset>40</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'lebrel'</description>
+  <highlighted_element>lebrel</highlighted_element>
+  <language>TEXT</language>
+  <offset>48</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/touch_controls.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/touch_controls.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'daxe'</description>
+  <highlighted_element>daxe</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/touch_controls.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/touch_controls.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'rdkexu'</description>
+  <highlighted_element>rdkexu</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/high_score.gd</file>
+  <line>3</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/high_score.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'highscore'</description>
+  <highlighted_element>highscore</highlighted_element>
+  <language>TEXT</language>
+  <offset>18</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/touch_controls.gd</file>
+  <line>112</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/touch_controls.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stylebox'</description>
+  <highlighted_element>stylebox</highlighted_element>
+  <language>TEXT</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/.godot/exported/133200997/file_cache</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/exported/133200997/file_cache" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>29</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/exported/133200997/file_cache</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/exported/133200997/file_cache" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'eacc'</description>
+  <highlighted_element>eacc</highlighted_element>
+  <language>TEXT</language>
+  <offset>135</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/icon.svg.import</file>
+  <line>6</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/icon.svg.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ctex'</description>
+  <highlighted_element>ctex</highlighted_element>
+  <language>TEXT</language>
+  <offset>70</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/icon.svg.import</file>
+  <line>8</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/icon.svg.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'vram'</description>
+  <highlighted_element>vram</highlighted_element>
+  <language>TEXT</language>
+  <offset>1</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/icon.svg.import</file>
+  <line>11</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/icon.svg.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'deps'</description>
+  <highlighted_element>deps</highlighted_element>
+  <language>TEXT</language>
+  <offset>1</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/high_score.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/high_score.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'dvjdd'</description>
+  <highlighted_element>dvjdd</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/high_score.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/high_score.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'rwun'</description>
+  <highlighted_element>rwun</highlighted_element>
+  <language>TEXT</language>
+  <offset>12</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/shared/events.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/shared/events.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'cvmeifysgqwa'</description>
+  <highlighted_element>cvmeifysgqwa</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>12</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/sfx.gd</file>
+  <line>84</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/sfx.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/sfx.gd</file>
+  <line>94</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/sfx.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'freqs'</description>
+  <highlighted_element>freqs</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/sfx.gd</file>
+  <line>102</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/sfx.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'lerpf'</description>
+  <highlighted_element>lerpf</highlighted_element>
+  <language>TEXT</language>
+  <offset>7</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/difficulty.gd</file>
+  <line>14</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/difficulty.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampi'</description>
+  <highlighted_element>clampi</highlighted_element>
+  <language>TEXT</language>
+  <offset>8</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/telegraph.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/telegraph.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'sucmsvk'</description>
+  <highlighted_element>sucmsvk</highlighted_element>
+  <language>TEXT</language>
+  <offset>10</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/video-script.md</file>
+  <line>3</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/video-script.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>50</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.md5</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.md5" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'dest'</description>
+  <highlighted_element>dest</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.md5</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.md5" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'abbfd'</description>
+  <highlighted_element>abbfd</highlighted_element>
+  <language>TEXT</language>
+  <offset>29</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/.godot/imported/lebrel-spend.csv-e879f970b725ca58bd71094c1f425de0.md5</file>
+  <line>2</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/imported/lebrel-spend.csv-e879f970b725ca58bd71094c1f425de0.md5" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'dest'</description>
+  <highlighted_element>dest</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/round_manager.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/round_manager.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'bqkf'</description>
+  <highlighted_element>bqkf</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/trap_mine.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/trap_mine.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'oyqd'</description>
+  <highlighted_element>oyqd</highlighted_element>
+  <language>TEXT</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/input_manager.gd</file>
+  <line>21</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/input_manager.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'virt'</description>
+  <highlighted_element>virt</highlighted_element>
+  <language>TEXT</language>
+  <offset>5</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/game_manager.gd</file>
+  <line>12</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/game_manager.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'highscore'</description>
+  <highlighted_element>highscore</highlighted_element>
+  <language>TEXT</language>
+  <offset>46</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/game_manager.gd</file>
+  <line>56</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/game_manager.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>23</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/game_manager.gd</file>
+  <line>202</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/game_manager.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>53</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/arena.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/arena.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'xuuao'</description>
+  <highlighted_element>xuuao</highlighted_element>
+  <language>TEXT</language>
+  <offset>10</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/echo_ai.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/echo_ai.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'bwoq'</description>
+  <highlighted_element>bwoq</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>4</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Lebrel'</description>
+  <highlighted_element>Lebrel</highlighted_element>
+  <language>Markdown</language>
+  <offset>56</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>18</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'godotengine'</description>
+  <highlighted_element>godotengine</highlighted_element>
+  <language>Markdown</language>
+  <offset>80</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>30</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>70</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>61</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>75</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>82</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'VALORANT'</description>
+  <highlighted_element>VALORANT</highlighted_element>
+  <language>Markdown</language>
+  <offset>6</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>112</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>32</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>117</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Lebrel'</description>
+  <highlighted_element>Lebrel</highlighted_element>
+  <language>Markdown</language>
+  <offset>2</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>117</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Lebrel'</description>
+  <highlighted_element>Lebrel</highlighted_element>
+  <language>Markdown</language>
+  <offset>153</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/habit_profile.gd</file>
+  <line>11</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/habit_profile.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>TEXT</language>
+  <offset>59</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/habit_profile.gd</file>
+  <line>13</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/habit_profile.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'DODG'</description>
+  <highlighted_element>DODG</highlighted_element>
+  <language>TEXT</language>
+  <offset>47</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/habit_profile.gd</file>
+  <line>89</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/habit_profile.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'aggr'</description>
+  <highlighted_element>aggr</highlighted_element>
+  <language>TEXT</language>
+  <offset>45</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/MODULES.md</file>
+  <line>150</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/MODULES.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>10</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/MODULES.md</file>
+  <line>242</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/MODULES.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>16</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/test/test_ai.gd</file>
+  <line>47</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/test/test_ai.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'absf'</description>
+  <highlighted_element>absf</highlighted_element>
+  <language>TEXT</language>
+  <offset>8</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/test/test_ai.gd</file>
+  <line>55</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/test/test_ai.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'minf'</description>
+  <highlighted_element>minf</highlighted_element>
+  <language>TEXT</language>
+  <offset>12</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/mirror_boss.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/mirror_boss.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'uwxj'</description>
+  <highlighted_element>uwxj</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/shared/events.gd</file>
+  <line>25</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/shared/events.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'SAMPL'</description>
+  <highlighted_element>SAMPL</highlighted_element>
+  <language>TEXT</language>
+  <offset>10</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/filesystem_cache10</file>
+  <line>6</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/filesystem_cache10" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ctex'</description>
+  <highlighted_element>ctex</highlighted_element>
+  <language>TEXT</language>
+  <offset>191</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/filesystem_cache10</file>
+  <line>7</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/filesystem_cache10" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'lebrel'</description>
+  <highlighted_element>lebrel</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/filesystem_cache10</file>
+  <line>7</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/filesystem_cache10" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'eeffe'</description>
+  <highlighted_element>eeffe</highlighted_element>
+  <language>TEXT</language>
+  <offset>100</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/filesystem_cache10</file>
+  <line>18</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/filesystem_cache10" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'itchio'</description>
+  <highlighted_element>itchio</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/filesystem_cache10</file>
+  <line>21</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/filesystem_cache10" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/player.gd</file>
+  <line>97</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/player.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'maxf'</description>
+  <highlighted_element>maxf</highlighted_element>
+  <language>TEXT</language>
+  <offset>12</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/player.gd</file>
+  <line>147</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/player.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'msec'</description>
+  <highlighted_element>msec</highlighted_element>
+  <language>TEXT</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/export_presets.cfg</file>
+  <line>23</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/export_presets.cfg" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'vram'</description>
+  <highlighted_element>vram</highlighted_element>
+  <language>textmate</language>
+  <offset>0</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/round_manager.gd</file>
+  <line>68</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/round_manager.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'maxf'</description>
+  <highlighted_element>maxf</highlighted_element>
+  <language>TEXT</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/difficulty.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/difficulty.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'qwjldobb'</description>
+  <highlighted_element>qwjldobb</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv.import</file>
+  <line>5</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'xnacfwshcuu'</description>
+  <highlighted_element>xnacfwshcuu</highlighted_element>
+  <language>TEXT</language>
+  <offset>13</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv.import</file>
+  <line>7</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'deps'</description>
+  <highlighted_element>deps</highlighted_element>
+  <language>TEXT</language>
+  <offset>1</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv.import</file>
+  <line>9</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'lebrel'</description>
+  <highlighted_element>lebrel</highlighted_element>
+  <language>TEXT</language>
+  <offset>14</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/lebrel-spend.csv.import</file>
+  <line>12</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/lebrel-spend.csv.import" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'dest'</description>
+  <highlighted_element>dest</highlighted_element>
+  <language>TEXT</language>
+  <offset>0</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/main.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/main.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ljskbivvd'</description>
+  <highlighted_element>ljskbivvd</highlighted_element>
+  <language>TEXT</language>
+  <offset>9</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/project.godot</file>
+  <line>11</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/project.godot" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>61</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/hud.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/hud.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'raeg'</description>
+  <highlighted_element>raeg</highlighted_element>
+  <language>TEXT</language>
+  <offset>8</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/main.gd</file>
+  <line>36</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/main.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'maxf'</description>
+  <highlighted_element>maxf</highlighted_element>
+  <language>TEXT</language>
+  <offset>19</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/main.gd</file>
+  <line>45</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/main.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>17</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/main.gd</file>
+  <line>47</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/main.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'randf'</description>
+  <highlighted_element>randf</highlighted_element>
+  <language>TEXT</language>
+  <offset>3</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/menus.gd</file>
+  <line>5</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/menus.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>38</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/menus.gd</file>
+  <line>98</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/menus.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stylebox'</description>
+  <highlighted_element>stylebox</highlighted_element>
+  <language>TEXT</language>
+  <offset>17</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/echo_notes.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/echo_notes.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'diwd'</description>
+  <highlighted_element>diwd</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/SHA512-SUMS.txt</file>
+  <line>4</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/SHA512-SUMS.txt" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'perfetto'</description>
+  <highlighted_element>perfetto</highlighted_element>
+  <language>TEXT</language>
+  <offset>170</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tools/SHA512-SUMS.txt</file>
+  <line>10</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/SHA512-SUMS.txt" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'horizonos'</description>
+  <highlighted_element>horizonos</highlighted_element>
+  <language>TEXT</language>
+  <offset>165</offset>
+  <length>9</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/hud.gd</file>
+  <line>129</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/hud.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'btns'</description>
+  <highlighted_element>btns</highlighted_element>
+  <language>TEXT</language>
+  <offset>5</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/hud.gd</file>
+  <line>171</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/hud.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stylebox'</description>
+  <highlighted_element>stylebox</highlighted_element>
+  <language>TEXT</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/hud.gd</file>
+  <line>221</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/hud.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>63</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/hud.gd</file>
+  <line>278</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/hud.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>20</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>90</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'nothreads'</description>
+  <highlighted_element>nothreads</highlighted_element>
+  <language>Shell Script</language>
+  <offset>40</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>94</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>25</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>29</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'accum'</description>
+  <highlighted_element>accum</highlighted_element>
+  <language>TEXT</language>
+  <offset>10</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>53</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampi'</description>
+  <highlighted_element>clampi</highlighted_element>
+  <language>TEXT</language>
+  <offset>18</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>203</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>TEXT</language>
+  <offset>33</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>214</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stddev'</description>
+  <highlighted_element>stddev</highlighted_element>
+  <language>TEXT</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>218</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'SAMPL'</description>
+  <highlighted_element>SAMPL</highlighted_element>
+  <language>TEXT</language>
+  <offset>50</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd</file>
+  <line>222</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'DODG'</description>
+  <highlighted_element>DODG</highlighted_element>
+  <language>TEXT</language>
+  <offset>30</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scenes/main.tscn</file>
+  <line>4</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scenes/main.tscn" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>58</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/.godot/editor/project_metadata.cfg</file>
+  <line>11</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/.godot/editor/project_metadata.cfg" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>textmate</language>
+  <offset>34</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/habit_profile.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/habit_profile.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'niehf'</description>
+  <highlighted_element>niehf</highlighted_element>
+  <language>TEXT</language>
+  <offset>7</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/habit_profile.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/habit_profile.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'iiegt'</description>
+  <highlighted_element>iiegt</highlighted_element>
+  <language>TEXT</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/game_manager.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/game_manager.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'bocaivyf'</description>
+  <highlighted_element>bocaivyf</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/trap_mine.gd</file>
+  <line>63</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/trap_mine.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/proof_mode.gd</file>
+  <line>59</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/proof_mode.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stylebox'</description>
+  <highlighted_element>stylebox</highlighted_element>
+  <language>TEXT</language>
+  <offset>18</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/autoloads-needed.txt</file>
+  <line>10</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/autoloads-needed.txt" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'tscn'</description>
+  <highlighted_element>tscn</highlighted_element>
+  <language>TEXT</language>
+  <offset>40</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ui/input_actions.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ui/input_actions.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'qarfu'</description>
+  <highlighted_element>qarfu</highlighted_element>
+  <language>TEXT</language>
+  <offset>14</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/README.md</file>
+  <line>40</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/README.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>66</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/echo_ai.gd</file>
+  <line>130</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/echo_ai.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/echo_ai.gd</file>
+  <line>136</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/echo_ai.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'randf'</description>
+  <highlighted_element>randf</highlighted_element>
+  <language>TEXT</language>
+  <offset>21</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/input_manager.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/input_manager.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'eahi'</description>
+  <highlighted_element>eahi</highlighted_element>
+  <language>TEXT</language>
+  <offset>11</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/telegraph.gd</file>
+  <line>56</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/telegraph.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>8</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/adaptations.gd</file>
+  <line>95</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/adaptations.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'maxf'</description>
+  <highlighted_element>maxf</highlighted_element>
+  <language>TEXT</language>
+  <offset>20</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/adaptations.gd</file>
+  <line>258</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/adaptations.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'perp'</description>
+  <highlighted_element>perp</highlighted_element>
+  <language>TEXT</language>
+  <offset>5</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/adaptations.gd</file>
+  <line>262</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/adaptations.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>10</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/adaptations.gd</file>
+  <line>280</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/adaptations.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'cand'</description>
+  <highlighted_element>cand</highlighted_element>
+  <language>TEXT</language>
+  <offset>7</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/ai/pattern_recorder.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'qkra'</description>
+  <highlighted_element>qkra</highlighted_element>
+  <language>TEXT</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/itchio-upload.md</file>
+  <line>10</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/itchio-upload.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'COEP'</description>
+  <highlighted_element>COEP</highlighted_element>
+  <language>Markdown</language>
+  <offset>67</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/itchio-upload.md</file>
+  <line>29</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/itchio-upload.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>54</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/shared/game_state.gd</file>
+  <line>15</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/shared/game_state.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'absf'</description>
+  <highlighted_element>absf</highlighted_element>
+  <language>TEXT</language>
+  <offset>4</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/shared/game_state.gd.uid</file>
+  <line>1</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/shared/game_state.gd.uid" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'qiaqeqod'</description>
+  <highlighted_element>qiaqeqod</highlighted_element>
+  <language>TEXT</language>
+  <offset>6</offset>
+  <length>8</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/arena.gd</file>
+  <line>48</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/arena.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampi'</description>
+  <highlighted_element>clampi</highlighted_element>
+  <language>TEXT</language>
+  <offset>12</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/arena.gd</file>
+  <line>56</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/arena.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'rects'</description>
+  <highlighted_element>rects</highlighted_element>
+  <language>TEXT</language>
+  <offset>16</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/arena.gd</file>
+  <line>75</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/arena.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampf'</description>
+  <highlighted_element>clampf</highlighted_element>
+  <language>TEXT</language>
+  <offset>2</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/arena.gd</file>
+  <line>86</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/arena.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Barsky'</description>
+  <highlighted_element>Barsky</highlighted_element>
+  <language>TEXT</language>
+  <offset>8</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/core/echo_base.gd</file>
+  <line>130</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/echo_base.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'clampi'</description>
+  <highlighted_element>clampi</highlighted_element>
+  <language>TEXT</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/echo_base.gd</file>
+  <line>148</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/echo_base.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'randf'</description>
+  <highlighted_element>randf</highlighted_element>
+  <language>TEXT</language>
+  <offset>20</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/echo_base.gd</file>
+  <line>160</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/echo_base.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'maxf'</description>
+  <highlighted_element>maxf</highlighted_element>
+  <language>TEXT</language>
+  <offset>12</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/echo_base.gd</file>
+  <line>304</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/echo_base.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'absf'</description>
+  <highlighted_element>absf</highlighted_element>
+  <language>TEXT</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/core/echo_base.gd</file>
+  <line>304</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/core/echo_base.gd" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'wrapf'</description>
+  <highlighted_element>wrapf</highlighted_element>
+  <language>TEXT</language>
+  <offset>19</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>4</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>53</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>157</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>Markdown</language>
+  <offset>34</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>159</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'DODG'</description>
+  <highlighted_element>DODG</highlighted_element>
+  <language>Markdown</language>
+  <offset>45</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>161</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'stddev'</description>
+  <highlighted_element>stddev</highlighted_element>
+  <language>Markdown</language>
+  <offset>42</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>161</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>Markdown</language>
+  <offset>104</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>161</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>Markdown</language>
+  <offset>230</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>162</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'SAMPL'</description>
+  <highlighted_element>SAMPL</highlighted_element>
+  <language>Markdown</language>
+  <offset>43</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>191</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>Markdown</language>
+  <offset>55</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>249</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'ATTAC'</description>
+  <highlighted_element>ATTAC</highlighted_element>
+  <language>Markdown</language>
+  <offset>64</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>287</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'SAMPL'</description>
+  <highlighted_element>SAMPL</highlighted_element>
+  <language>Markdown</language>
+  <offset>224</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>402</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'godotengine'</description>
+  <highlighted_element>godotengine</highlighted_element>
+  <language>Markdown</language>
+  <offset>53</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>417</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Typo</problem_class>
+  <description>Typo: In word 'Devpost'</description>
+  <highlighted_element>Devpost</highlighted_element>
+  <language>Markdown</language>
+  <offset>69</offset>
+  <length>7</length>
+</problem>
+</problems>

@@ -1,0 +1,49 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>64</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>When '3-min' is used as a modifier, it is usually spelled with a hyphen.</description>
+  <highlighted_element>3 min</highlighted_element>
+  <language>Markdown</language>
+  <offset>17</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/MODULES.md</file>
+  <line>121</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/MODULES.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>A determiner may be missing.</description>
+  <highlighted_element>rarest</highlighted_element>
+  <language>Markdown</language>
+  <offset>60</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/MODULES.md</file>
+  <line>154</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/MODULES.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>When '3-min' is used as a modifier, it is usually spelled with a hyphen.</description>
+  <highlighted_element>3 min</highlighted_element>
+  <language>Markdown</language>
+  <offset>4</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>371</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>Did you mean the noun life or love?</description>
+  <highlighted_element>live</highlighted_element>
+  <language>Markdown</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem>
+</problems>

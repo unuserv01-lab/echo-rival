@@ -1,0 +1,162 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/video-script.md</file>
+  <line>9</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/video-script.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Time | Shot | Narration (voiceover) | |---|---|---| | 0:00–0:15 | Title screen, idle arena, ECHO d...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>1884</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>15</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Check | Result | |---|---| | `which godot` | Empty — no pre-installed binary (as expected). | | Ed...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>717</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/SCOPE-LOCK.md</file>
+  <line>110</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/SCOPE-LOCK.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Risk | Mitigation | |---|---| | Web export host headers (COOP/COEP) | Export threads OFF; itch.io ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>1178</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>25</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Action | Keyboard | Mouse | Touch | |---|---|---|---| | Move | WASD / Arrow keys | Hold left butto...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>462</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/README.md</file>
+  <line>41</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/README.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Adaptation | Trigger | Tell | Counter-play | |---|---|---|---| | **SIDE SNARE** | Attack from one ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>582</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/demo-script.md</file>
+  <line>39</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/demo-script.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Adaptation | Do this deliberately | You will see | |---|---|---| | FALSE TELEGRAPH | Dodge within ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>507</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tools/README.md</file>
+  <line>8</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tools/README.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| File | What it is | |---|---| | `Godot_v4.7.2-stable_linux.x86_64` | Editor binary (146 MB). Use t...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>402</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>49</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Action | Keyboard | Mouse | Touch | |---|---|---|---| | Move | WASD / Arrow keys | — (hold left bu...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>484</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>64</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Stat | Player | ECHO (Rounds 1–4) | MIRROR (Round 5) | |---|---|---|---| | HP | 100 | 100 | 150 | ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>652</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>94</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Round | ECHO behavior | Adaptations armed (max) | Notes | |---|---|---|---| | 1 | &quot;Naive&quot; — approa...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>521</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>120</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Event | Fields recorded | |---|---| | `ATTACK` | `t` (round time), `side` (LEFT/RIGHT/ABOVE/BELOW ...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>694</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>155</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Metric | Definition | Range | |---|---|---| | `side_bias` | Weighted share of ATTACKs from the dom...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>1155</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>284</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| MIRROR property | Built from player's recorded data | |---|---| | **Defense weights** | MIRROR blo...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>1941</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/GDD.md</file>
+  <line>311</line>
+  <module>echo-rival</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/GDD.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Incorrect table formatting</problem_class>
+  <description>Table is not correctly formatted</description>
+  <highlighted_element>| Event | Points | |---|---| | Damage dealt to ECHO/MIRROR | 10 per damage point | | Round won | +50...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>418</length>
+</problem>
+</problems>
