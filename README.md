@@ -14,8 +14,7 @@ English. Deadline: 12 Jan 2027 11:00 PST (13 Jan 2027 02:00 WIB).
 
 ## Play
 
-**Play link:** *(itch.io link — added by the coordinator after upload;
-see `docs/itchio-upload.md`)*
+**Play link:** https://unuserv01-lab.github.io/echo-rival/
 
 Or run it locally: open the project in Godot 4.7.2 and press Play, or serve
 the web export (`python3 -m http.server` in the export folder).
