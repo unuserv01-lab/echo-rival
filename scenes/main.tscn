@@ -1,0 +1,31 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/arena.tscn" id="2_arena"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://scenes/echo.tscn" id="4_echo"]
+[ext_resource type="Script" path="res://scripts/core/input_manager.gd" id="5_input"]
+[ext_resource type="Script" path="res://scripts/core/round_manager.gd" id="6_round"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="7_hud"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Arena" parent="." instance=ExtResource("2_arena")]
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector2(320, 360)
+
+[node name="Echo" parent="." instance=ExtResource("4_echo")]
+position = Vector2(960, 360)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+
+[node name="InputManager" type="Node" parent="."]
+script = ExtResource("5_input")
+
+[node name="RoundManager" type="Node" parent="."]
+script = ExtResource("6_round")
+
+[node name="HUD" parent="." instance=ExtResource("7_hud")]
